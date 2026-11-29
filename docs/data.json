@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:52:44.158617Z",
+ "updated": "2026-11-29T10:15:05.856922Z",
  "quiet": {
   "from": 22,
   "to": 7
@@ -193,7 +193,7 @@
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "25 Stück"
+     "text": "31 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
@@ -511,7 +511,7 @@
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "19 Stück"
+     "text": "33 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
@@ -653,13 +653,13 @@
      "name": "dm Plinganserstraße 33",
      "dist": 1.73,
      "inStock": true,
-     "text": "19 Stück"
+     "text": "33 Stück"
     },
     {
      "name": "dm Lindwurmstraße 95",
      "dist": 1.83,
      "inStock": true,
-     "text": "25 Stück"
+     "text": "31 Stück"
     },
     {
      "name": "dm Goethestraße 30",
