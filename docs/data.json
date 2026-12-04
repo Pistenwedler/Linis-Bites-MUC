@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:06:06.072352Z",
+ "updated": "2026-12-04T09:39:35.448699Z",
  "quiet": {
   "from": 22,
   "to": 7
@@ -29,7 +29,7 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "32 Stück"
+     "text": "43 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
@@ -87,7 +87,7 @@
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "21 Stück"
+     "text": "19 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
@@ -140,12 +140,12 @@
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "23 Stück"
+     "text": "22 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "24 Stück"
+     "text": "23 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -241,17 +241,17 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "6 Stück"
+     "text": "17 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "23 Stück"
+     "text": "20 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "38 Stück"
+     "text": "37 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -347,7 +347,7 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "12 Stück"
+     "text": "24 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
@@ -511,7 +511,7 @@
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "16 Stück"
+     "text": "28 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
@@ -576,7 +576,7 @@
      "name": "dm Theresienhöhe 5",
      "dist": 1.13,
      "inStock": true,
-     "text": "12 Stück"
+     "text": "24 Stück"
     },
     {
      "name": "dm Plinganserstraße 33",
@@ -600,7 +600,7 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "6 Stück"
+     "text": "17 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
@@ -618,7 +618,7 @@
      "name": "dm Tegernseer Landstr. 64",
      "dist": 3.96,
      "inStock": true,
-     "text": "32 Stück"
+     "text": "43 Stück"
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-raspberry-almond-pralinis-packshot-box.jpg?v=1792477497&width=400",
@@ -653,7 +653,7 @@
      "name": "dm Plinganserstraße 33",
      "dist": 1.73,
      "inStock": true,
-     "text": "16 Stück"
+     "text": "28 Stück"
     },
     {
      "name": "dm Lindwurmstraße 95",
@@ -671,19 +671,19 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "23 Stück"
+     "text": "20 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "23 Stück"
+     "text": "22 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
      "dist": 3.43,
      "inStock": true,
-     "text": "21 Stück"
+     "text": "19 Stück"
     },
     {
      "name": "dm Tegernseer Landstr. 64",
@@ -730,13 +730,13 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "38 Stück"
+     "text": "37 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "24 Stück"
+     "text": "23 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
