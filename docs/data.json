@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:31:11.940025Z",
+ "updated": "2026-12-14T15:33:19.972782Z",
  "quiet": {
   "from": 22,
   "to": 7
@@ -29,12 +29,12 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "31 Stück"
+     "text": "30 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "17 Stück"
+     "text": "38 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": false,
@@ -46,12 +46,12 @@
      "level": null,
      "text": ""
     },
-    "Matcha Raspberry": {
+    "White Hazelnut": {
      "inStock": false,
      "level": null,
      "text": ""
     },
-    "White Hazelnut": {
+    "Matcha Raspberry": {
      "inStock": false,
      "level": null,
      "text": ""
@@ -87,24 +87,24 @@
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "30 Stück"
+     "text": "21 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "16 Stück"
+     "text": "15 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
      "level": null,
      "text": ""
     },
-    "Matcha Raspberry": {
+    "White Hazelnut": {
      "inStock": false,
      "level": null,
      "text": ""
     },
-    "White Hazelnut": {
+    "Matcha Raspberry": {
      "inStock": false,
      "level": null,
      "text": ""
@@ -135,29 +135,29 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "41 Stück"
+     "text": "53 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "2 Stück"
+     "text": "37 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "22 Stück"
+     "text": "34 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
      "level": null,
      "text": ""
     },
-    "Matcha Raspberry": {
+    "White Hazelnut": {
      "inStock": false,
      "level": null,
      "text": ""
     },
-    "White Hazelnut": {
+    "Matcha Raspberry": {
      "inStock": false,
      "level": null,
      "text": ""
@@ -193,24 +193,24 @@
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "38 Stück"
+     "text": "35 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "23 Stück"
+     "text": "21 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
      "level": null,
      "text": ""
     },
-    "Matcha Raspberry": {
+    "White Hazelnut": {
      "inStock": false,
      "level": null,
      "text": ""
     },
-    "White Hazelnut": {
+    "Matcha Raspberry": {
      "inStock": false,
      "level": null,
      "text": ""
@@ -241,29 +241,29 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "22 Stück"
+     "text": "15 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "40 Stück"
+     "text": "31 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "26 Stück"
+     "text": "15 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
      "level": null,
      "text": ""
     },
-    "Matcha Raspberry": {
+    "White Hazelnut": {
      "inStock": false,
      "level": null,
      "text": ""
     },
-    "White Hazelnut": {
+    "Matcha Raspberry": {
      "inStock": false,
      "level": null,
      "text": ""
@@ -311,12 +311,12 @@
      "level": null,
      "text": ""
     },
-    "Matcha Raspberry": {
+    "White Hazelnut": {
      "inStock": false,
      "level": null,
      "text": ""
     },
-    "White Hazelnut": {
+    "Matcha Raspberry": {
      "inStock": false,
      "level": null,
      "text": ""
@@ -352,7 +352,7 @@
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "12 Stück"
+     "text": "24 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": false,
@@ -364,12 +364,12 @@
      "level": null,
      "text": ""
     },
-    "Matcha Raspberry": {
+    "White Hazelnut": {
      "inStock": false,
      "level": null,
      "text": ""
     },
-    "White Hazelnut": {
+    "Matcha Raspberry": {
      "inStock": false,
      "level": null,
      "text": ""
@@ -400,12 +400,12 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "22 Stück"
+     "text": "32 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "4 Stück"
+     "text": "28 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": false,
@@ -417,12 +417,12 @@
      "level": null,
      "text": ""
     },
-    "Matcha Raspberry": {
+    "White Hazelnut": {
      "inStock": false,
      "level": null,
      "text": ""
     },
-    "White Hazelnut": {
+    "Matcha Raspberry": {
      "inStock": false,
      "level": null,
      "text": ""
@@ -453,7 +453,7 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "17 Stück"
+     "text": "16 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
@@ -470,12 +470,12 @@
      "level": null,
      "text": ""
     },
-    "Matcha Raspberry": {
+    "White Hazelnut": {
      "inStock": false,
      "level": null,
      "text": ""
     },
-    "White Hazelnut": {
+    "Matcha Raspberry": {
      "inStock": false,
      "level": null,
      "text": ""
@@ -506,7 +506,7 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "22 Stück"
+     "text": "20 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
@@ -516,19 +516,19 @@
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "38 Stück"
+     "text": "36 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
      "level": null,
      "text": ""
     },
-    "Matcha Raspberry": {
+    "White Hazelnut": {
      "inStock": false,
      "level": null,
      "text": ""
     },
-    "White Hazelnut": {
+    "Matcha Raspberry": {
      "inStock": false,
      "level": null,
      "text": ""
@@ -549,8 +549,8 @@
   "2975242": "Salted Pistachio",
   "1714169": "Salted Peanut Butter",
   "1714136": "Creamy Coconut",
-  "3105015": "Matcha Raspberry",
-  "3121815": "White Hazelnut"
+  "3121815": "White Hazelnut",
+  "3105015": "Matcha Raspberry"
  },
  "dm_partial": [],
  "cards": [
@@ -564,13 +564,13 @@
      "name": "dm Westendstraße 98",
      "dist": 0.6,
      "inStock": true,
-     "text": "22 Stück"
+     "text": "32 Stück"
     },
     {
      "name": "dm Tübinger Straße 3e",
      "dist": 0.75,
      "inStock": true,
-     "text": "17 Stück"
+     "text": "16 Stück"
     },
     {
      "name": "dm Theresienhöhe 5",
@@ -582,7 +582,7 @@
      "name": "dm Plinganserstraße 33",
      "dist": 1.73,
      "inStock": true,
-     "text": "22 Stück"
+     "text": "20 Stück"
     },
     {
      "name": "dm Lindwurmstraße 95",
@@ -600,13 +600,13 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "22 Stück"
+     "text": "15 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "41 Stück"
+     "text": "53 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
@@ -618,7 +618,7 @@
      "name": "dm Tegernseer Landstr. 64",
      "dist": 3.96,
      "inStock": true,
-     "text": "31 Stück"
+     "text": "30 Stück"
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-raspberry-almond-pralinis-packshot-box.jpg?v=1792477497&width=400",
@@ -635,7 +635,7 @@
      "name": "dm Westendstraße 98",
      "dist": 0.6,
      "inStock": true,
-     "text": "4 Stück"
+     "text": "28 Stück"
     },
     {
      "name": "dm Tübinger Straße 3e",
@@ -647,7 +647,7 @@
      "name": "dm Theresienhöhe 5",
      "dist": 1.13,
      "inStock": true,
-     "text": "12 Stück"
+     "text": "24 Stück"
     },
     {
      "name": "dm Plinganserstraße 33",
@@ -659,7 +659,7 @@
      "name": "dm Lindwurmstraße 95",
      "dist": 1.83,
      "inStock": true,
-     "text": "38 Stück"
+     "text": "35 Stück"
     },
     {
      "name": "dm Goethestraße 30",
@@ -671,25 +671,25 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "40 Stück"
+     "text": "31 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "2 Stück"
+     "text": "37 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
      "dist": 3.43,
      "inStock": true,
-     "text": "30 Stück"
+     "text": "21 Stück"
     },
     {
      "name": "dm Tegernseer Landstr. 64",
      "dist": 3.96,
      "inStock": true,
-     "text": "17 Stück"
+     "text": "38 Stück"
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-salted-pistachio-pralinis-packshot-box.jpg?v=1792477474&width=400",
@@ -712,13 +712,13 @@
      "name": "dm Plinganserstraße 33",
      "dist": 1.73,
      "inStock": true,
-     "text": "38 Stück"
+     "text": "36 Stück"
     },
     {
      "name": "dm Lindwurmstraße 95",
      "dist": 1.83,
      "inStock": true,
-     "text": "23 Stück"
+     "text": "21 Stück"
     },
     {
      "name": "dm Goethestraße 30",
@@ -730,19 +730,19 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "26 Stück"
+     "text": "15 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "22 Stück"
+     "text": "34 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
      "dist": 3.43,
      "inStock": true,
-     "text": "16 Stück"
+     "text": "15 Stück"
     },
     {
      "name": "dm Westendstraße 98",
@@ -1201,7 +1201,7 @@
    "stores": [],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-white-spekulatius-pralinis-boxshot.jpg?v=1796291399&width=400",
    "url": "https://linisbites.com/products/bio-pralinis-white-spekulatius-lini-s-bites-x-adorable-caro-edition-12er-box-kopie",
-   "online": true
+   "online": false
   },
   {
    "name": "Spekulatius",
@@ -1393,11 +1393,11 @@
   ],
   [
    "ok",
-   "https://products.dm.de/availability/api/v2/map/basic/DE/3105015/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
+   "https://products.dm.de/availability/api/v2/map/basic/DE/3121815/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
   ],
   [
    "ok",
-   "https://products.dm.de/availability/api/v2/map/basic/DE/3121815/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
+   "https://products.dm.de/availability/api/v2/map/basic/DE/3105015/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
   ],
   [
    "ok",
