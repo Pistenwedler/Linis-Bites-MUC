@@ -1,11 +1,542 @@
 {
- "updated": "2026-12-15T12:36:52.643834Z",
+ "updated": "2026-12-15T19:32:30.797457Z",
  "quiet": {
   "from": 22,
   "to": 7
  },
- "dm": [],
- "dm_error": "RuntimeError('keine dm-Filialliste abrufbar (siehe dm_debug)') - zeige Stand von 2026-12-14 15:33 UTC",
+ "dm": [
+  {
+   "id": "1917",
+   "sid": "D37L",
+   "name": "dm Tegernseer Landstr. 64",
+   "dist": 3.96,
+   "items": {
+    "Vanilla Cookie": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Carrot Cake": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Tiramisu": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Raspberry Almond": {
+     "inStock": true,
+     "level": null,
+     "text": "23 Stück"
+    },
+    "Salted Pistachio": {
+     "inStock": true,
+     "level": null,
+     "text": "35 Stück"
+    },
+    "Salted Peanut Butter": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Creamy Coconut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Matcha Raspberry": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "White Hazelnut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    }
+   }
+  },
+  {
+   "id": "2661",
+   "sid": "D4EL",
+   "name": "dm Kühbachstraße 3-9",
+   "dist": 3.43,
+   "items": {
+    "Vanilla Cookie": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Carrot Cake": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Tiramisu": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Raspberry Almond": {
+     "inStock": true,
+     "level": null,
+     "text": "35 Stück"
+    },
+    "Salted Pistachio": {
+     "inStock": true,
+     "level": null,
+     "text": "30 Stück"
+    },
+    "Salted Peanut Butter": {
+     "inStock": true,
+     "level": null,
+     "text": "7 Stück"
+    },
+    "Creamy Coconut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Matcha Raspberry": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "White Hazelnut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    }
+   }
+  },
+  {
+   "id": "2528",
+   "sid": "D498",
+   "name": "dm Klenzestraße 52a",
+   "dist": 2.82,
+   "items": {
+    "Vanilla Cookie": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Carrot Cake": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Tiramisu": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Raspberry Almond": {
+     "inStock": true,
+     "level": null,
+     "text": "50 Stück"
+    },
+    "Salted Pistachio": {
+     "inStock": true,
+     "level": null,
+     "text": "35 Stück"
+    },
+    "Salted Peanut Butter": {
+     "inStock": true,
+     "level": null,
+     "text": "33 Stück"
+    },
+    "Creamy Coconut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Matcha Raspberry": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "White Hazelnut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    }
+   }
+  },
+  {
+   "id": "237",
+   "sid": "D09L",
+   "name": "dm Lindwurmstraße 95",
+   "dist": 1.83,
+   "items": {
+    "Vanilla Cookie": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Carrot Cake": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Tiramisu": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Raspberry Almond": {
+     "inStock": true,
+     "level": null,
+     "text": "26 Stück"
+    },
+    "Salted Pistachio": {
+     "inStock": true,
+     "level": null,
+     "text": "44 Stück"
+    },
+    "Salted Peanut Butter": {
+     "inStock": true,
+     "level": null,
+     "text": "21 Stück"
+    },
+    "Creamy Coconut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Matcha Raspberry": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "White Hazelnut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    }
+   }
+  },
+  {
+   "id": "3123",
+   "sid": "D5A3",
+   "name": "dm Sendlinger-Tor-Platz 11",
+   "dist": 2.47,
+   "items": {
+    "Vanilla Cookie": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Carrot Cake": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Tiramisu": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Raspberry Almond": {
+     "inStock": true,
+     "level": null,
+     "text": "19 Stück"
+    },
+    "Salted Pistachio": {
+     "inStock": true,
+     "level": null,
+     "text": "9 Stück"
+    },
+    "Salted Peanut Butter": {
+     "inStock": true,
+     "level": null,
+     "text": "14 Stück"
+    },
+    "Creamy Coconut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Matcha Raspberry": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "White Hazelnut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    }
+   }
+  },
+  {
+   "id": "2795",
+   "sid": "D4KB",
+   "name": "dm Goethestraße 30",
+   "dist": 1.86,
+   "items": {
+    "Vanilla Cookie": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Carrot Cake": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Tiramisu": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Raspberry Almond": {
+     "inStock": true,
+     "level": null,
+     "text": "13 Stück"
+    },
+    "Salted Pistachio": {
+     "inStock": true,
+     "level": null,
+     "text": "6 Stück"
+    },
+    "Salted Peanut Butter": {
+     "inStock": true,
+     "level": null,
+     "text": "10 Stück"
+    },
+    "Creamy Coconut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Matcha Raspberry": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "White Hazelnut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    }
+   }
+  },
+  {
+   "id": "2691",
+   "sid": "D4G3",
+   "name": "dm Theresienhöhe 5",
+   "dist": 1.13,
+   "items": {
+    "Vanilla Cookie": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Carrot Cake": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Tiramisu": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Raspberry Almond": {
+     "inStock": true,
+     "level": null,
+     "text": "30 Stück"
+    },
+    "Salted Pistachio": {
+     "inStock": true,
+     "level": null,
+     "text": "24 Stück"
+    },
+    "Salted Peanut Butter": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Creamy Coconut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Matcha Raspberry": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "White Hazelnut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    }
+   }
+  },
+  {
+   "id": "1973",
+   "sid": "D3A5",
+   "name": "dm Westendstraße 98",
+   "dist": 0.6,
+   "items": {
+    "Vanilla Cookie": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Carrot Cake": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Tiramisu": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Raspberry Almond": {
+     "inStock": true,
+     "level": null,
+     "text": "29 Stück"
+    },
+    "Salted Pistachio": {
+     "inStock": true,
+     "level": null,
+     "text": "25 Stück"
+    },
+    "Salted Peanut Butter": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Creamy Coconut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Matcha Raspberry": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "White Hazelnut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    }
+   }
+  },
+  {
+   "id": "2962",
+   "sid": "D53A",
+   "name": "dm Tübinger Straße 3e",
+   "dist": 0.75,
+   "items": {
+    "Vanilla Cookie": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Carrot Cake": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Tiramisu": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Raspberry Almond": {
+     "inStock": true,
+     "level": null,
+     "text": "13 Stück"
+    },
+    "Salted Pistachio": {
+     "inStock": true,
+     "level": null,
+     "text": "17 Stück"
+    },
+    "Salted Peanut Butter": {
+     "inStock": true,
+     "level": null,
+     "text": "12 Stück"
+    },
+    "Creamy Coconut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Matcha Raspberry": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "White Hazelnut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    }
+   }
+  },
+  {
+   "id": "320",
+   "sid": "D0D8",
+   "name": "dm Plinganserstraße 33",
+   "dist": 1.73,
+   "items": {
+    "Vanilla Cookie": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Carrot Cake": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Tiramisu": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Raspberry Almond": {
+     "inStock": true,
+     "level": null,
+     "text": "12 Stück"
+    },
+    "Salted Pistachio": {
+     "inStock": true,
+     "level": null,
+     "text": "66 Stück"
+    },
+    "Salted Peanut Butter": {
+     "inStock": true,
+     "level": null,
+     "text": "30 Stück"
+    },
+    "Creamy Coconut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "Matcha Raspberry": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    },
+    "White Hazelnut": {
+     "inStock": false,
+     "level": null,
+     "text": ""
+    }
+   }
+  }
+ ],
+ "dm_error": null,
  "dm_unmatched": [],
  "links": {
   "lini": "https://linisbites.com/collections/pralinis"
@@ -13,8 +544,15 @@
  "dm_products": {
   "3121779": "Vanilla Cookie",
   "3121805": "Carrot Cake",
-  "3121823": "Tiramisu"
+  "3121823": "Tiramisu",
+  "1714108": "Raspberry Almond",
+  "2975242": "Salted Pistachio",
+  "1714169": "Salted Peanut Butter",
+  "1714136": "Creamy Coconut",
+  "3105015": "Matcha Raspberry",
+  "3121815": "White Hazelnut"
  },
+ "dm_partial": [],
  "cards": [
   {
    "name": "Raspberry Almond",
@@ -26,65 +564,65 @@
      "name": "dm Westendstraße 98",
      "dist": 0.6,
      "inStock": true,
-     "text": "32 Stück"
+     "text": "29 Stück"
     },
     {
      "name": "dm Tübinger Straße 3e",
      "dist": 0.75,
      "inStock": true,
-     "text": "16 Stück"
+     "text": "13 Stück"
     },
     {
      "name": "dm Theresienhöhe 5",
      "dist": 1.13,
      "inStock": true,
-     "text": "32 Stück"
+     "text": "30 Stück"
     },
     {
      "name": "dm Plinganserstraße 33",
      "dist": 1.73,
      "inStock": true,
-     "text": "20 Stück"
+     "text": "12 Stück"
     },
     {
      "name": "dm Lindwurmstraße 95",
      "dist": 1.83,
      "inStock": true,
-     "text": "18 Stück"
+     "text": "26 Stück"
     },
     {
      "name": "dm Goethestraße 30",
      "dist": 1.86,
      "inStock": true,
-     "text": "14 Stück"
+     "text": "13 Stück"
     },
     {
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "15 Stück"
+     "text": "19 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "53 Stück"
+     "text": "50 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
      "dist": 3.43,
      "inStock": true,
-     "text": "39 Stück"
+     "text": "35 Stück"
     },
     {
      "name": "dm Tegernseer Landstr. 64",
      "dist": 3.96,
      "inStock": true,
-     "text": "30 Stück"
+     "text": "23 Stück"
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-raspberry-almond-pralinis-packshot-box.jpg?v=1792477497&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-raspberry-almond",
+   "url": "https://linisbites.com/products/bio-pralinis-raspberry-almond-12er-box",
    "online": true
   },
   {
@@ -97,13 +635,13 @@
      "name": "dm Westendstraße 98",
      "dist": 0.6,
      "inStock": true,
-     "text": "28 Stück"
+     "text": "25 Stück"
     },
     {
      "name": "dm Tübinger Straße 3e",
      "dist": 0.75,
      "inStock": true,
-     "text": "20 Stück"
+     "text": "17 Stück"
     },
     {
      "name": "dm Theresienhöhe 5",
@@ -115,47 +653,47 @@
      "name": "dm Plinganserstraße 33",
      "dist": 1.73,
      "inStock": true,
-     "text": "60 Stück"
+     "text": "66 Stück"
     },
     {
      "name": "dm Lindwurmstraße 95",
      "dist": 1.83,
      "inStock": true,
-     "text": "35 Stück"
+     "text": "44 Stück"
     },
     {
      "name": "dm Goethestraße 30",
      "dist": 1.86,
      "inStock": true,
-     "text": "9 Stück"
+     "text": "6 Stück"
     },
     {
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "31 Stück"
+     "text": "9 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "37 Stück"
+     "text": "35 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
      "dist": 3.43,
      "inStock": true,
-     "text": "21 Stück"
+     "text": "30 Stück"
     },
     {
      "name": "dm Tegernseer Landstr. 64",
      "dist": 3.96,
      "inStock": true,
-     "text": "38 Stück"
+     "text": "35 Stück"
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-salted-pistachio-pralinis-packshot-box.jpg?v=1792477474&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-salted-pistachio",
+   "url": "https://linisbites.com/products/bio-pralinis-salted-pistachio-12er-box",
    "online": true
   },
   {
@@ -174,7 +712,7 @@
      "name": "dm Plinganserstraße 33",
      "dist": 1.73,
      "inStock": true,
-     "text": "36 Stück"
+     "text": "30 Stück"
     },
     {
      "name": "dm Lindwurmstraße 95",
@@ -186,25 +724,25 @@
      "name": "dm Goethestraße 30",
      "dist": 1.86,
      "inStock": true,
-     "text": "12 Stück"
+     "text": "10 Stück"
     },
     {
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "15 Stück"
+     "text": "14 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "34 Stück"
+     "text": "33 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
      "dist": 3.43,
      "inStock": true,
-     "text": "15 Stück"
+     "text": "7 Stück"
     },
     {
      "name": "dm Westendstraße 98",
@@ -226,7 +764,7 @@
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-salted-peanut-pralinis-packshot-box.jpg?v=1792477510&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-salted-peanut-butter",
+   "url": "https://linisbites.com/products/bio-pralinis-salted-peanut-butter-12er-box",
    "online": true
   },
   {
@@ -368,7 +906,7 @@
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-creamy-coconut-pralinis-packshot-box.jpg?v=1792477447&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-creamy-coconut",
+   "url": "https://linisbites.com/products/bio-pralinis-creamy-coconut-12er-box",
    "online": true
   },
   {
@@ -439,7 +977,7 @@
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-matcha-raspberry-pralinis-packshot-box.jpg?v=1792477504&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-matcha-raspberry",
+   "url": "https://linisbites.com/products/bio-pralinis-matcha-raspberry-12er-box",
    "online": true
   },
   {
@@ -510,7 +1048,7 @@
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-tiramisu-pralinis-packshot-box.jpg?v=1792477489&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-tiramisu",
+   "url": "https://linisbites.com/products/bio-pralinis-tiramisu-12er-box",
    "online": true
   },
   {
@@ -581,7 +1119,7 @@
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-vanilla-cookie-pralinis-packshot-box.jpg?v=1792477481&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-vanilla-cookie",
+   "url": "https://linisbites.com/products/bio-pralinis-vanilla-cookie-12er-box",
    "online": true
   },
   {
@@ -652,7 +1190,7 @@
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-white-hazelnut-pralinis-packshot-box.jpg?v=1792477530&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-white-hazelnut-community-edition",
+   "url": "https://linisbites.com/products/bio-pralinis-white-hazelnut-community-edition-12er-box",
    "online": true
   },
   {
@@ -662,8 +1200,8 @@
    "total": 0,
    "stores": [],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-white-spekulatius-pralinis-boxshot.jpg?v=1796291399&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-white-spekulatius-lini-s-bites-x-adorable-caro-edition-12er-box-kopie",
-   "online": false
+   "url": "https://linisbites.com/products/bio-pralinis-white-spekulatius-linis-bites-x-adorable-caro-edition-12er-box",
+   "online": true
   },
   {
    "name": "Spekulatius",
@@ -672,7 +1210,7 @@
    "total": 0,
    "stores": [],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-spekulatius-pralinis-boxshot.jpg?v=1791535601&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-spekulatius",
+   "url": "https://linisbites.com/products/bio-pralinis-spekulatius-12er-box",
    "online": true
   },
   {
@@ -682,7 +1220,7 @@
    "total": 0,
    "stores": [],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-pralinis-salted-pretzel-packshot-box.jpg?v=1792506989&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-salted-pretzel",
+   "url": "https://linisbites.com/products/bio-pralinis-salted-pretzel-12er-box",
    "online": true
   },
   {
@@ -692,27 +1230,7 @@
    "total": 0,
    "stores": [],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-al-limone-pralinis-packshot-box.jpg?v=1792506963&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-al-limone-limited-wedding-edition",
-   "online": true
-  },
-  {
-   "name": "White Coconut",
-   "tracked": false,
-   "count": 0,
-   "total": 0,
-   "stores": [],
-   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-white-coconut-pralinis-packshot-box.jpg?v=1792477439&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-white-coconut",
-   "online": true
-  },
-  {
-   "name": "Hazelnut Choco",
-   "tracked": false,
-   "count": 0,
-   "total": 0,
-   "stores": [],
-   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-hazelnut-choco-pralinis-packshot-box.jpg?v=1792477465&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-hazelnut-choco",
+   "url": "https://linisbites.com/products/bio-pralinis-al-limone-limited-wedding-edition-12er-box",
    "online": true
   },
   {
@@ -722,7 +1240,27 @@
    "total": 0,
    "stores": [],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/inis-bites-energy-balls-brownie-caramel-pralinis-packshot-box.jpg?v=1792477456&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-brownie-caramel",
+   "url": "https://linisbites.com/products/bio-pralinis-brownie-caramel-12er-box",
+   "online": true
+  },
+  {
+   "name": "Hazelnut Choco",
+   "tracked": false,
+   "count": 0,
+   "total": 0,
+   "stores": [],
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-hazelnut-choco-pralinis-packshot-box.jpg?v=1792477465&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-hazelnut-choco-12er-box",
+   "online": true
+  },
+  {
+   "name": "White Coconut",
+   "tracked": false,
+   "count": 0,
+   "total": 0,
+   "stores": [],
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-white-coconut-pralinis-packshot-box.jpg?v=1792477439&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-white-coconut-12er-box",
    "online": true
   },
   {
@@ -758,83 +1296,116 @@
  ],
  "dm_debug": [
   [
-   403,
-   "https://product-search.services.dmtech.com/de/search/static?query=lini%27s+bites+pralinis&pageSize=40",
-   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+   "ok",
+   "https://product-search.services.dmtech.com/de/search/static?query=lini%27s+bites+pralinis&pageSize=40"
   ],
   [
-   403,
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Tegernseer+Landstr.+64%2C+81541+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlP",
-   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+   "ok",
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Tegernseer+Landstr.+64%2C+81541+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlP"
   ],
   [
-   403,
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=K%C3%BChbachstra%C3%9Fe+3-9%2C+81543+M%C3%BCnchen&fields=storeId,storeNumber,address,stor",
-   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+   "ok",
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=K%C3%BChbachstra%C3%9Fe+3-9%2C+81543+M%C3%BCnchen&fields=storeId,storeNumber,address,stor"
   ],
   [
-   403,
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Klenzestra%C3%9Fe+52a%2C+80469+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlPa",
-   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+   "ok",
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Klenzestra%C3%9Fe+52a%2C+80469+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlPa"
   ],
   [
-   403,
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Lindwurmstra%C3%9Fe+95%2C+80337+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlP",
-   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+   "ok",
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Lindwurmstra%C3%9Fe+95%2C+80337+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlP"
   ],
   [
-   403,
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Sendlinger-Tor-Platz+11%2C+80336+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrl",
-   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+   "ok",
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Sendlinger-Tor-Platz+11%2C+80336+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrl"
   ],
   [
-   403,
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Goethestra%C3%9Fe+30%2C+80336+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlPat",
-   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+   "ok",
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Goethestra%C3%9Fe+30%2C+80336+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlPat"
   ],
   [
-   403,
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Theresienh%C3%B6he+5%2C+80339+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlPat",
-   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+   "ok",
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Theresienh%C3%B6he+5%2C+80339+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlPat"
   ],
   [
-   403,
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Westendstra%C3%9Fe+98%2C+80339+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlPa",
-   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+   "ok",
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Westendstra%C3%9Fe+98%2C+80339+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlPa"
   ],
   [
-   403,
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=T%C3%BCbinger+Stra%C3%9Fe+3e%2C+80686+M%C3%BCnchen&fields=storeId,storeNumber,address,sto",
-   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+   "ok",
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=T%C3%BCbinger+Stra%C3%9Fe+3e%2C+80686+M%C3%BCnchen&fields=storeId,storeNumber,address,sto"
   ],
   [
-   403,
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Plinganserstra%C3%9Fe+33%2C+81369+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUr",
-   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+   "ok",
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Plinganserstra%C3%9Fe+33%2C+81369+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUr"
   ],
   [
-   403,
-   "https://store-data-service.services.dmtech.com/stores/nearby/48.13333,11.53361/8?countryCode=DE",
-   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+   "ok",
+   "https://store-data-service.services.dmtech.com/stores/nearby/48.13333,11.53361/8?countryCode=DE"
   ],
   [
-   403,
-   "https://store-data-service.services.dmtech.com/stores/nearby/48.14000,11.51000/3?countryCode=DE",
-   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+   "ok",
+   "https://store-data-service.services.dmtech.com/stores/nearby/48.14000,11.51000/3?countryCode=DE"
   ],
   [
-   403,
-   "https://store-data-service.services.dmtech.com/stores/nearby/48.11950,11.54550/3?countryCode=DE",
-   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+   "ok",
+   "https://store-data-service.services.dmtech.com/stores/nearby/48.11950,11.54550/3?countryCode=DE"
   ],
   [
-   403,
-   "https://store-data-service.services.dmtech.com/stores/nearby/48.11850,11.58000/3?countryCode=DE",
-   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+   "ok",
+   "https://store-data-service.services.dmtech.com/stores/nearby/48.11850,11.58000/3?countryCode=DE"
   ],
   [
    "dm_stores_gefunden",
-   0
+   27
+  ],
+  [
+   "ok",
+   "https://products.dm.de/availability/api/v2/map/basic/DE/3121779/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
+  ],
+  [
+   "dm_antwort_beispiel",
+   "{\"D37L\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", \"text\": \"Keine Information\"}, \"D4EL\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", \"text\": \"Keine Information\"}, \"D498\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", \"text\": \"Keine Information\"}, \"D09L\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", \"text\": \"Keine Information\"}, \"D5A3\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", \"text\": \"Keine Information\"}, \"D4KB\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", \"text\": \"Keine Information\"}, \"D4G3\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", \"text\": \"Keine Information\"}, \"D3A5\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", \"text\": \"Keine Information\"}, \"D53A\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", "
+  ],
+  [
+   "ok",
+   "https://products.dm.de/availability/api/v2/map/basic/DE/3121805/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
+  ],
+  [
+   "ok",
+   "https://products.dm.de/availability/api/v2/map/basic/DE/3121823/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
+  ],
+  [
+   "ok",
+   "https://products.dm.de/availability/api/v2/map/basic/DE/1714108/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
+  ],
+  [
+   "ok",
+   "https://products.dm.de/availability/api/v2/map/basic/DE/2975242/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
+  ],
+  [
+   "ok",
+   "https://products.dm.de/availability/api/v2/map/basic/DE/1714169/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
+  ],
+  [
+   "ok",
+   "https://products.dm.de/availability/api/v2/map/basic/DE/1714136/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
+  ],
+  [
+   "ok",
+   "https://products.dm.de/availability/api/v2/map/basic/DE/3105015/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
+  ],
+  [
+   "ok",
+   "https://products.dm.de/availability/api/v2/map/basic/DE/3121815/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
+  ],
+  [
+   "ok",
+   "https://linisbites.com/collections/pralinis/products.json?limit=250"
+  ],
+  [
+   "lini_sorten",
+   18
   ]
  ]
 }
