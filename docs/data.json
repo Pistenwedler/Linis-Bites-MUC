@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:21:55.673745Z",
+ "updated": "2026-12-18T09:27:28.338469Z",
  "quiet": {
   "from": 22,
   "to": 7
@@ -87,12 +87,12 @@
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "30 Stück"
+     "text": "29 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "18 Stück"
+     "text": "17 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -135,7 +135,7 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "69 Stück"
+     "text": "68 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
@@ -188,7 +188,7 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "21 Stück"
+     "text": "33 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
@@ -241,17 +241,17 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "94 Stück"
+     "text": "88 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "35 Stück"
+     "text": "29 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "38 Stück"
+     "text": "35 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -347,12 +347,12 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "27 Stück"
+     "text": "26 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "21 Stück"
+     "text": "20 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": false,
@@ -400,7 +400,7 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "27 Stück"
+     "text": "25 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
@@ -564,7 +564,7 @@
      "name": "dm Westendstraße 98",
      "dist": 0.6,
      "inStock": true,
-     "text": "27 Stück"
+     "text": "25 Stück"
     },
     {
      "name": "dm Tübinger Straße 3e",
@@ -576,7 +576,7 @@
      "name": "dm Theresienhöhe 5",
      "dist": 1.13,
      "inStock": true,
-     "text": "27 Stück"
+     "text": "26 Stück"
     },
     {
      "name": "dm Plinganserstraße 33",
@@ -588,7 +588,7 @@
      "name": "dm Lindwurmstraße 95",
      "dist": 1.83,
      "inStock": true,
-     "text": "21 Stück"
+     "text": "33 Stück"
     },
     {
      "name": "dm Goethestraße 30",
@@ -600,13 +600,13 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "94 Stück"
+     "text": "88 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "69 Stück"
+     "text": "68 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
@@ -647,7 +647,7 @@
      "name": "dm Theresienhöhe 5",
      "dist": 1.13,
      "inStock": true,
-     "text": "21 Stück"
+     "text": "20 Stück"
     },
     {
      "name": "dm Plinganserstraße 33",
@@ -671,7 +671,7 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "35 Stück"
+     "text": "29 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
@@ -683,7 +683,7 @@
      "name": "dm Kühbachstraße 3-9",
      "dist": 3.43,
      "inStock": true,
-     "text": "30 Stück"
+     "text": "29 Stück"
     },
     {
      "name": "dm Tegernseer Landstr. 64",
@@ -730,7 +730,7 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "38 Stück"
+     "text": "35 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
@@ -742,7 +742,7 @@
      "name": "dm Kühbachstraße 3-9",
      "dist": 3.43,
      "inStock": true,
-     "text": "18 Stück"
+     "text": "17 Stück"
     },
     {
      "name": "dm Westendstraße 98",
