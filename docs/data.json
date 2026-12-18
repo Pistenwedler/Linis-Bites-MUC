@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:27:28.338469Z",
+ "updated": "2026-12-18T16:11:45.494769Z",
  "quiet": {
   "from": 22,
   "to": 7
@@ -29,12 +29,12 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "30 Stück"
+     "text": "42 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "26 Stück"
+     "text": "25 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": false,
@@ -82,12 +82,12 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "46 Stück"
+     "text": "45 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "29 Stück"
+     "text": "25 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
@@ -135,17 +135,17 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "68 Stück"
+     "text": "67 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "45 Stück"
+     "text": "42 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "42 Stück"
+     "text": "40 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -188,17 +188,17 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "33 Stück"
+     "text": "30 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "33 Stück"
+     "text": "31 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "27 Stück"
+     "text": "25 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -241,17 +241,17 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "88 Stück"
+     "text": "64 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "29 Stück"
+     "text": "23 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "35 Stück"
+     "text": "33 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -299,7 +299,7 @@
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "17 Stück"
+     "text": "15 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
@@ -400,12 +400,12 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "25 Stück"
+     "text": "34 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "23 Stück"
+     "text": "33 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": false,
@@ -506,17 +506,17 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "20 Stück"
+     "text": "18 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "57 Stück"
+     "text": "53 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "27 Stück"
+     "text": "26 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -564,7 +564,7 @@
      "name": "dm Westendstraße 98",
      "dist": 0.6,
      "inStock": true,
-     "text": "25 Stück"
+     "text": "34 Stück"
     },
     {
      "name": "dm Tübinger Straße 3e",
@@ -582,13 +582,13 @@
      "name": "dm Plinganserstraße 33",
      "dist": 1.73,
      "inStock": true,
-     "text": "20 Stück"
+     "text": "18 Stück"
     },
     {
      "name": "dm Lindwurmstraße 95",
      "dist": 1.83,
      "inStock": true,
-     "text": "33 Stück"
+     "text": "30 Stück"
     },
     {
      "name": "dm Goethestraße 30",
@@ -600,25 +600,25 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "88 Stück"
+     "text": "64 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "68 Stück"
+     "text": "67 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
      "dist": 3.43,
      "inStock": true,
-     "text": "46 Stück"
+     "text": "45 Stück"
     },
     {
      "name": "dm Tegernseer Landstr. 64",
      "dist": 3.96,
      "inStock": true,
-     "text": "30 Stück"
+     "text": "42 Stück"
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-raspberry-almond-pralinis-packshot-box.jpg?v=1792477497&width=400",
@@ -635,7 +635,7 @@
      "name": "dm Westendstraße 98",
      "dist": 0.6,
      "inStock": true,
-     "text": "23 Stück"
+     "text": "33 Stück"
     },
     {
      "name": "dm Tübinger Straße 3e",
@@ -653,43 +653,43 @@
      "name": "dm Plinganserstraße 33",
      "dist": 1.73,
      "inStock": true,
-     "text": "57 Stück"
+     "text": "53 Stück"
     },
     {
      "name": "dm Lindwurmstraße 95",
      "dist": 1.83,
      "inStock": true,
-     "text": "33 Stück"
+     "text": "31 Stück"
     },
     {
      "name": "dm Goethestraße 30",
      "dist": 1.86,
      "inStock": true,
-     "text": "17 Stück"
+     "text": "15 Stück"
     },
     {
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "29 Stück"
+     "text": "23 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "45 Stück"
+     "text": "42 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
      "dist": 3.43,
      "inStock": true,
-     "text": "29 Stück"
+     "text": "25 Stück"
     },
     {
      "name": "dm Tegernseer Landstr. 64",
      "dist": 3.96,
      "inStock": true,
-     "text": "26 Stück"
+     "text": "25 Stück"
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-salted-pistachio-pralinis-packshot-box.jpg?v=1792477474&width=400",
@@ -712,13 +712,13 @@
      "name": "dm Plinganserstraße 33",
      "dist": 1.73,
      "inStock": true,
-     "text": "27 Stück"
+     "text": "26 Stück"
     },
     {
      "name": "dm Lindwurmstraße 95",
      "dist": 1.83,
      "inStock": true,
-     "text": "27 Stück"
+     "text": "25 Stück"
     },
     {
      "name": "dm Goethestraße 30",
@@ -730,13 +730,13 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "35 Stück"
+     "text": "33 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "42 Stück"
+     "text": "40 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
