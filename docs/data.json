@@ -1,542 +1,11 @@
 {
- "updated": "2026-12-20T13:13:33.212147Z",
+ "updated": "2026-12-20T18:16:52.382259Z",
  "quiet": {
   "from": 22,
   "to": 7
  },
- "dm": [
-  {
-   "id": "1917",
-   "sid": "D37L",
-   "name": "dm Tegernseer Landstr. 64",
-   "dist": 3.96,
-   "items": {
-    "Vanilla Cookie": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Carrot Cake": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Tiramisu": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Raspberry Almond": {
-     "inStock": true,
-     "level": null,
-     "text": "41 Stück"
-    },
-    "Salted Pistachio": {
-     "inStock": true,
-     "level": null,
-     "text": "19 Stück"
-    },
-    "Salted Peanut Butter": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Creamy Coconut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "White Hazelnut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Matcha Raspberry": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    }
-   }
-  },
-  {
-   "id": "2661",
-   "sid": "D4EL",
-   "name": "dm Kühbachstraße 3-9",
-   "dist": 3.43,
-   "items": {
-    "Vanilla Cookie": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Carrot Cake": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Tiramisu": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Raspberry Almond": {
-     "inStock": true,
-     "level": null,
-     "text": "41 Stück"
-    },
-    "Salted Pistachio": {
-     "inStock": true,
-     "level": null,
-     "text": "16 Stück"
-    },
-    "Salted Peanut Butter": {
-     "inStock": true,
-     "level": null,
-     "text": "15 Stück"
-    },
-    "Creamy Coconut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "White Hazelnut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Matcha Raspberry": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    }
-   }
-  },
-  {
-   "id": "2528",
-   "sid": "D498",
-   "name": "dm Klenzestraße 52a",
-   "dist": 2.82,
-   "items": {
-    "Vanilla Cookie": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Carrot Cake": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Tiramisu": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Raspberry Almond": {
-     "inStock": true,
-     "level": null,
-     "text": "62 Stück"
-    },
-    "Salted Pistachio": {
-     "inStock": true,
-     "level": null,
-     "text": "38 Stück"
-    },
-    "Salted Peanut Butter": {
-     "inStock": true,
-     "level": null,
-     "text": "38 Stück"
-    },
-    "Creamy Coconut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "White Hazelnut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Matcha Raspberry": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    }
-   }
-  },
-  {
-   "id": "237",
-   "sid": "D09L",
-   "name": "dm Lindwurmstraße 95",
-   "dist": 1.83,
-   "items": {
-    "Vanilla Cookie": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Carrot Cake": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Tiramisu": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Raspberry Almond": {
-     "inStock": true,
-     "level": null,
-     "text": "27 Stück"
-    },
-    "Salted Pistachio": {
-     "inStock": true,
-     "level": null,
-     "text": "28 Stück"
-    },
-    "Salted Peanut Butter": {
-     "inStock": true,
-     "level": null,
-     "text": "24 Stück"
-    },
-    "Creamy Coconut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "White Hazelnut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Matcha Raspberry": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    }
-   }
-  },
-  {
-   "id": "3123",
-   "sid": "D5A3",
-   "name": "dm Sendlinger-Tor-Platz 11",
-   "dist": 2.47,
-   "items": {
-    "Vanilla Cookie": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Carrot Cake": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Tiramisu": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Raspberry Almond": {
-     "inStock": true,
-     "level": null,
-     "text": "63 Stück"
-    },
-    "Salted Pistachio": {
-     "inStock": true,
-     "level": null,
-     "text": "23 Stück"
-    },
-    "Salted Peanut Butter": {
-     "inStock": true,
-     "level": null,
-     "text": "36 Stück"
-    },
-    "Creamy Coconut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "White Hazelnut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Matcha Raspberry": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    }
-   }
-  },
-  {
-   "id": "2795",
-   "sid": "D4KB",
-   "name": "dm Goethestraße 30",
-   "dist": 1.86,
-   "items": {
-    "Vanilla Cookie": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Carrot Cake": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Tiramisu": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Raspberry Almond": {
-     "inStock": true,
-     "level": null,
-     "text": "22 Stück"
-    },
-    "Salted Pistachio": {
-     "inStock": true,
-     "level": null,
-     "text": "15 Stück"
-    },
-    "Salted Peanut Butter": {
-     "inStock": true,
-     "level": null,
-     "text": "20 Stück"
-    },
-    "Creamy Coconut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "White Hazelnut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Matcha Raspberry": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    }
-   }
-  },
-  {
-   "id": "2691",
-   "sid": "D4G3",
-   "name": "dm Theresienhöhe 5",
-   "dist": 1.13,
-   "items": {
-    "Vanilla Cookie": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Carrot Cake": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Tiramisu": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Raspberry Almond": {
-     "inStock": true,
-     "level": null,
-     "text": "17 Stück"
-    },
-    "Salted Pistachio": {
-     "inStock": true,
-     "level": null,
-     "text": "28 Stück"
-    },
-    "Salted Peanut Butter": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Creamy Coconut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "White Hazelnut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Matcha Raspberry": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    }
-   }
-  },
-  {
-   "id": "1973",
-   "sid": "D3A5",
-   "name": "dm Westendstraße 98",
-   "dist": 0.6,
-   "items": {
-    "Vanilla Cookie": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Carrot Cake": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Tiramisu": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Raspberry Almond": {
-     "inStock": true,
-     "level": null,
-     "text": "28 Stück"
-    },
-    "Salted Pistachio": {
-     "inStock": true,
-     "level": null,
-     "text": "31 Stück"
-    },
-    "Salted Peanut Butter": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Creamy Coconut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "White Hazelnut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Matcha Raspberry": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    }
-   }
-  },
-  {
-   "id": "2962",
-   "sid": "D53A",
-   "name": "dm Tübinger Straße 3e",
-   "dist": 0.75,
-   "items": {
-    "Vanilla Cookie": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Carrot Cake": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Tiramisu": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Raspberry Almond": {
-     "inStock": true,
-     "level": null,
-     "text": "10 Stück"
-    },
-    "Salted Pistachio": {
-     "inStock": true,
-     "level": null,
-     "text": "14 Stück"
-    },
-    "Salted Peanut Butter": {
-     "inStock": true,
-     "level": null,
-     "text": "8 Stück"
-    },
-    "Creamy Coconut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "White Hazelnut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Matcha Raspberry": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    }
-   }
-  },
-  {
-   "id": "320",
-   "sid": "D0D8",
-   "name": "dm Plinganserstraße 33",
-   "dist": 1.73,
-   "items": {
-    "Vanilla Cookie": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Carrot Cake": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Tiramisu": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Raspberry Almond": {
-     "inStock": true,
-     "level": null,
-     "text": "16 Stück"
-    },
-    "Salted Pistachio": {
-     "inStock": true,
-     "level": null,
-     "text": "46 Stück"
-    },
-    "Salted Peanut Butter": {
-     "inStock": true,
-     "level": null,
-     "text": "24 Stück"
-    },
-    "Creamy Coconut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "White Hazelnut": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    },
-    "Matcha Raspberry": {
-     "inStock": false,
-     "level": null,
-     "text": ""
-    }
-   }
-  }
- ],
- "dm_error": null,
+ "dm": [],
+ "dm_error": "RuntimeError('keine dm-Filialliste abrufbar (siehe dm_debug)') - zeige Stand von 2026-12-20 13:13 UTC",
  "dm_unmatched": [],
  "links": {
   "lini": "https://linisbites.com/collections/pralinis"
@@ -544,15 +13,8 @@
  "dm_products": {
   "3121779": "Vanilla Cookie",
   "3121805": "Carrot Cake",
-  "3121823": "Tiramisu",
-  "1714108": "Raspberry Almond",
-  "2975242": "Salted Pistachio",
-  "1714169": "Salted Peanut Butter",
-  "1714136": "Creamy Coconut",
-  "3121815": "White Hazelnut",
-  "3105015": "Matcha Raspberry"
+  "3121823": "Tiramisu"
  },
- "dm_partial": [],
  "cards": [
   {
    "name": "Raspberry Almond",
@@ -1286,116 +748,83 @@
  ],
  "dm_debug": [
   [
-   "ok",
-   "https://product-search.services.dmtech.com/de/search/static?query=lini%27s+bites+pralinis&pageSize=40"
+   403,
+   "https://product-search.services.dmtech.com/de/search/static?query=lini%27s+bites+pralinis&pageSize=40",
+   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
   ],
   [
-   "ok",
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Tegernseer+Landstr.+64%2C+81541+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlP"
+   403,
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Tegernseer+Landstr.+64%2C+81541+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlP",
+   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
   ],
   [
-   "ok",
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=K%C3%BChbachstra%C3%9Fe+3-9%2C+81543+M%C3%BCnchen&fields=storeId,storeNumber,address,stor"
+   403,
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=K%C3%BChbachstra%C3%9Fe+3-9%2C+81543+M%C3%BCnchen&fields=storeId,storeNumber,address,stor",
+   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
   ],
   [
-   "ok",
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Klenzestra%C3%9Fe+52a%2C+80469+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlPa"
+   403,
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Klenzestra%C3%9Fe+52a%2C+80469+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlPa",
+   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
   ],
   [
-   "ok",
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Lindwurmstra%C3%9Fe+95%2C+80337+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlP"
+   403,
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Lindwurmstra%C3%9Fe+95%2C+80337+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlP",
+   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
   ],
   [
-   "ok",
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Sendlinger-Tor-Platz+11%2C+80336+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrl"
+   403,
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Sendlinger-Tor-Platz+11%2C+80336+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrl",
+   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
   ],
   [
-   "ok",
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Goethestra%C3%9Fe+30%2C+80336+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlPat"
+   403,
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Goethestra%C3%9Fe+30%2C+80336+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlPat",
+   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
   ],
   [
-   "ok",
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Theresienh%C3%B6he+5%2C+80339+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlPat"
+   403,
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Theresienh%C3%B6he+5%2C+80339+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlPat",
+   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
   ],
   [
-   "ok",
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Westendstra%C3%9Fe+98%2C+80339+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlPa"
+   403,
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Westendstra%C3%9Fe+98%2C+80339+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUrlPa",
+   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
   ],
   [
-   "ok",
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=T%C3%BCbinger+Stra%C3%9Fe+3e%2C+80686+M%C3%BCnchen&fields=storeId,storeNumber,address,sto"
+   403,
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=T%C3%BCbinger+Stra%C3%9Fe+3e%2C+80686+M%C3%BCnchen&fields=storeId,storeNumber,address,sto",
+   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
   ],
   [
-   "ok",
-   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Plinganserstra%C3%9Fe+33%2C+81369+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUr"
+   403,
+   "https://store-data-service.services.dmtech.com/stores/list/DE/0/10?addressPrefix=Plinganserstra%C3%9Fe+33%2C+81369+M%C3%BCnchen&fields=storeId,storeNumber,address,storeUr",
+   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
   ],
   [
-   "ok",
-   "https://store-data-service.services.dmtech.com/stores/nearby/48.13333,11.53361/8?countryCode=DE"
+   403,
+   "https://store-data-service.services.dmtech.com/stores/nearby/48.13333,11.53361/8?countryCode=DE",
+   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
   ],
   [
-   "ok",
-   "https://store-data-service.services.dmtech.com/stores/nearby/48.14000,11.51000/3?countryCode=DE"
+   403,
+   "https://store-data-service.services.dmtech.com/stores/nearby/48.14000,11.51000/3?countryCode=DE",
+   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
   ],
   [
-   "ok",
-   "https://store-data-service.services.dmtech.com/stores/nearby/48.11950,11.54550/3?countryCode=DE"
+   403,
+   "https://store-data-service.services.dmtech.com/stores/nearby/48.11950,11.54550/3?countryCode=DE",
+   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
   ],
   [
-   "ok",
-   "https://store-data-service.services.dmtech.com/stores/nearby/48.11850,11.58000/3?countryCode=DE"
+   403,
+   "https://store-data-service.services.dmtech.com/stores/nearby/48.11850,11.58000/3?countryCode=DE",
+   "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
   ],
   [
    "dm_stores_gefunden",
-   27
-  ],
-  [
-   "ok",
-   "https://products.dm.de/availability/api/v2/map/basic/DE/3121779/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
-  ],
-  [
-   "dm_antwort_beispiel",
-   "{\"D37L\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", \"text\": \"Keine Information\"}, \"D4EL\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", \"text\": \"Keine Information\"}, \"D498\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", \"text\": \"Keine Information\"}, \"D09L\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", \"text\": \"Keine Information\"}, \"D5A3\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", \"text\": \"Keine Information\"}, \"D4KB\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", \"text\": \"Keine Information\"}, \"D4G3\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", \"text\": \"Keine Information\"}, \"D3A5\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", \"text\": \"Keine Information\"}, \"D53A\": {\"icon\": \"RED\", \"iconLabel\": \"Status rot\", "
-  ],
-  [
-   "ok",
-   "https://products.dm.de/availability/api/v2/map/basic/DE/3121805/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
-  ],
-  [
-   "ok",
-   "https://products.dm.de/availability/api/v2/map/basic/DE/3121823/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
-  ],
-  [
-   "ok",
-   "https://products.dm.de/availability/api/v2/map/basic/DE/1714108/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
-  ],
-  [
-   "ok",
-   "https://products.dm.de/availability/api/v2/map/basic/DE/2975242/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
-  ],
-  [
-   "ok",
-   "https://products.dm.de/availability/api/v2/map/basic/DE/1714169/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
-  ],
-  [
-   "ok",
-   "https://products.dm.de/availability/api/v2/map/basic/DE/1714136/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
-  ],
-  [
-   "ok",
-   "https://products.dm.de/availability/api/v2/map/basic/DE/3121815/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
-  ],
-  [
-   "ok",
-   "https://products.dm.de/availability/api/v2/map/basic/DE/3105015/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
-  ],
-  [
-   "ok",
-   "https://linisbites.com/collections/pralinis/products.json?limit=250"
-  ],
-  [
-   "lini_sorten",
-   17
+   0
   ]
  ]
 }
