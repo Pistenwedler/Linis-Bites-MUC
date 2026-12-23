@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:50:38.857353Z",
+ "updated": "2026-12-23T17:12:17.438132Z",
  "quiet": {
   "from": 22,
   "to": 7
@@ -145,7 +145,7 @@
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "33 Stück"
+     "text": "32 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -251,7 +251,7 @@
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "35 Stück"
+     "text": "26 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -463,7 +463,7 @@
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "6 Stück"
+     "text": "5 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -516,7 +516,7 @@
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "14 Stück"
+     "text": "13 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -706,13 +706,13 @@
      "name": "dm Tübinger Straße 3e",
      "dist": 0.75,
      "inStock": true,
-     "text": "6 Stück"
+     "text": "5 Stück"
     },
     {
      "name": "dm Plinganserstraße 33",
      "dist": 1.73,
      "inStock": true,
-     "text": "14 Stück"
+     "text": "13 Stück"
     },
     {
      "name": "dm Lindwurmstraße 95",
@@ -730,13 +730,13 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "35 Stück"
+     "text": "26 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "33 Stück"
+     "text": "32 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
