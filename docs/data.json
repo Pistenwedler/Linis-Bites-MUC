@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:35:15.988687Z",
+ "updated": "2026-12-25T17:39:30.414537Z",
  "quiet": {
   "from": 22,
   "to": 7
@@ -906,7 +906,7 @@
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-creamy-coconut-pralinis-packshot-box.jpg?v=1792477447&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-creamy-coconut-12er-box",
+   "url": "https://linisbites.com/products/bio-pralinis-creamy-coconut",
    "online": true
   },
   {
@@ -977,7 +977,7 @@
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-matcha-raspberry-pralinis-packshot-box.jpg?v=1792477504&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-matcha-raspberry-12er-box",
+   "url": "https://linisbites.com/products/bio-pralinis-matcha-raspberry",
    "online": true
   },
   {
@@ -1119,7 +1119,7 @@
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-vanilla-cookie-pralinis-packshot-box.jpg?v=1792477481&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-vanilla-cookie-12er-box",
+   "url": "https://linisbites.com/products/bio-pralinis-vanilla-cookie",
    "online": true
   },
   {
@@ -1190,7 +1190,7 @@
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-white-hazelnut-pralinis-packshot-box.jpg?v=1792477530&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-white-hazelnut-community-edition-12er-box",
+   "url": "https://linisbites.com/products/bio-pralinis-white-hazelnut-community-edition",
    "online": true
   },
   {
@@ -1200,7 +1200,7 @@
    "total": 0,
    "stores": [],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-white-spekulatius-pralinis-boxshot.jpg?v=1796291399&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-white-spekulatius-linis-bites-x-adorable-caro-edition-12er-box",
+   "url": "https://linisbites.com/products/bio-pralinis-white-spekulatius-lini-s-bites-x-adorable-caro-edition-12er-box-kopie",
    "online": true
   },
   {
@@ -1210,7 +1210,7 @@
    "total": 0,
    "stores": [],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-spekulatius-pralinis-boxshot.jpg?v=1791535601&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-spekulatius-12er-box",
+   "url": "https://linisbites.com/products/bio-pralinis-spekulatius",
    "online": true
   },
   {
@@ -1230,7 +1230,7 @@
    "total": 0,
    "stores": [],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-al-limone-pralinis-packshot-box.jpg?v=1792506963&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-al-limone-limited-wedding-edition-12er-box",
+   "url": "https://linisbites.com/products/bio-pralinis-al-limone-limited-wedding-edition",
    "online": true
   },
   {
@@ -1250,7 +1250,7 @@
    "total": 0,
    "stores": [],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-hazelnut-choco-pralinis-packshot-box.jpg?v=1792477465&width=400",
-   "url": "https://linisbites.com/products/bio-pralinis-hazelnut-choco-12er-box",
+   "url": "https://linisbites.com/products/bio-pralinis-hazelnut-choco",
    "online": false
   },
   {
@@ -1281,6 +1281,16 @@
    "stores": [],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-cosy-moments-box-main-shot.jpg?v=1795591307&width=400",
    "url": "https://linisbites.com/products/cosy-moments-box",
+   "online": true
+  },
+  {
+   "name": "Lebkuchen",
+   "tracked": false,
+   "count": 0,
+   "total": 0,
+   "stores": [],
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-eileens-lebkuchen-bites-boxshot.jpg?v=1791535577&width=400",
+   "url": "https://linisbites.com/products/bio-lebkuchen-bites",
    "online": true
   }
  ],
@@ -1394,8 +1404,12 @@
    "https://linisbites.com/collections/pralinis/products.json?limit=250"
   ],
   [
+   "ok",
+   "https://linisbites.com/products.json?limit=250"
+  ],
+  [
    "lini_sorten",
-   17
+   18
   ]
  ]
 }
