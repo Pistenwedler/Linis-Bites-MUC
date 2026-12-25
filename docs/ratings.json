@@ -1,0 +1,27 @@
+{
+ "favorites": ["Lebkuchen", "Brownie Caramel", "Vanilla Cookie"],
+ "stars": {
+  "Lebkuchen": 5,
+  "Brownie Caramel": 5,
+  "Vanilla Cookie": 5,
+  "Creamy Coconut": 4,
+  "White Raspberry Almond": 4,
+  "Salted Pistachio": 4,
+  "Al Limone": 4,
+  "Spekulatius": 4,
+  "Tiramisu": 4,
+  "Hazelnut Choco": 4,
+  "Raspberry Almond": 4,
+  "White Hazelnut Choco": 3,
+  "White Coconut": 3,
+  "Carrot Cake": 3,
+  "White Hazelnut": 3,
+  "White Salted Pistachio": 2,
+  "Blueberry Almond": 2,
+  "White Spekulatius": 2,
+  "White Brownie Caramel": 2,
+  "White Blueberry Almond": 2,
+  "Salted Pretzel": 1,
+  "Matcha Raspberry": 1
+ }
+}

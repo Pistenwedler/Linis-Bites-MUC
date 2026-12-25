@@ -173,6 +173,7 @@ def dm_diag(stores, prods):
     return out
 
 LINI = "https://linisbites.com"
+EXTRA = {"biolebkuchenbites": "Lebkuchen"}  # Sorten ausserhalb der Pralini-Kollektion: Schluessel des Shop-Titels -> Name
 
 def pkey(title):
     t = re.sub(r"\(.*?\)", "", str(title))
@@ -192,10 +193,18 @@ def lini():
                 except Exception: pass
         except Exception as e:
             DEBUG.append(["lini", repr(e)[:150]])
+    # Die Kollektion enthaelt nur die 12er-Boxen. Einzelstuecke und EXTRA-Sorten kommen aus dem Gesamtsortiment.
+    try: rest, complete = get(f"{LINI}/products.json?limit=250").get("products", []), True
+    except Exception: rest, complete = [], False
+    known = {pkey(p.get("title", "")) for p in prods}
+    seen = {p.get("handle") for p in prods}
+    prods = prods + [p for p in rest if p.get("handle") not in seen and pkey(p.get("title", "")) in known | set(EXTRA)]
     out = {}
     for p in prods:
         title = p.get("title", ""); k = pkey(title)
         if not k: continue
+        name = EXTRA.get(k) or re.sub(r"Bio Pralinis|\(.*?\)|–.*", "", title).strip()
+        k = pkey(name) if k in EXTRA else k
         img = ""
         if p.get("images"):
             im = p["images"][0]; img = im.get("src", "") if isinstance(im, dict) else str(im)
@@ -203,13 +212,16 @@ def lini():
         if img.startswith("//"): img = "https:" + img
         if img: img += ("&" if "?" in img else "?") + "width=400"
         avail = any(v.get("available") for v in p.get("variants", []))
-        url = f"{LINI}/products/{p.get('handle')}"
-        e = out.setdefault(k, {"name": re.sub(r"Bio Pralinis|\(.*?\)|–.*", "", title).strip(), "image": "", "url": "", "online": None})
+        e = out.setdefault(k, {"name": name, "image": "", "url": "", "online": False, "rank": None})
         if img and not e["image"]: e["image"] = img
-        if "12er" not in title.lower(): e["url"], e["online"] = url, avail
-        else:
-            if e["online"] is None: e["online"] = avail
-            if not e["url"]: e["url"] = url
+        # Verfuegbar, sobald Einzelstueck oder Box da ist. Der Link zeigt auf das Lieferbare, sonst aufs Einzelstueck.
+        e["online"] = e["online"] or avail
+        rank = (not avail, "12er" in title.lower())
+        if e["rank"] is None or rank < e["rank"]: e["rank"], e["url"] = rank, f"{LINI}/products/{p.get('handle')}"
+    for e in out.values():
+        del e["rank"]
+        # Ohne Gesamtsortiment ist "Box weg" nur die halbe Wahrheit: lieber unbekannt als spaeter falsches "wieder da"
+        if not complete and not e["online"]: e["online"] = None
     DEBUG.append(["lini_sorten", len(out)])
     return out
 
