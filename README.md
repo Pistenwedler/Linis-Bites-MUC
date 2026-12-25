@@ -8,6 +8,7 @@ linisbites.com und schickt per ntfy eine Push-Nachricht, wenn eine Sorte wieder 
 - `scrape.py`        Abfrage (dm + Lini's), schreibt `docs/data.json`, sendet Push
 - `stores.json`      Filialen (dm aktiv, Rossmann nur vorbereitet)
 - `docs/index.html`  Dashboard, liest `docs/data.json`
+- `docs/ratings.json` Favoriten und Sterne, von Hand gepflegt
 - `.github/workflows/update.yml`  stuendlicher Lauf (cron `7 * * * *`, mit Nachtruhe) und Test-Push per Hand
 - `rossmann.py`      geparkt, siehe unten
 - `docs/data.json`   aktueller Stand, wird automatisch geschrieben
@@ -33,6 +34,13 @@ Alle Pralinis, die dm in seiner Produktsuche fuehrt, werden automatisch pro Fili
 Lini's gibt (derzeit z. B. Spekulatius und Brownie Caramel), stehen unten unter "Weitere Sorten (nur online)" mit
 Online-Status. Nimmt dm eine davon auf, wandert sie von selbst in die Filialliste, und es kommt eine Push-Nachricht.
 Der Haken "Nur verfuegbare Sorten zeigen" blendet die Online-Liste aus.
+
+## Favoriten und Sterne
+`docs/ratings.json` enthaelt die Bewertung aus dem Adventskalender 2026. Sorten unter `favorites` stehen im Dashboard
+immer ganz oben, in dieser Reihenfolge; `stars` sind 1 bis 5 Sterne je Sorte. Zugeordnet wird ueber den Sortennamen.
+Sorten ohne Eintrag zeigen keine Sterne.
+Lebkuchen ist ein Riegel und wird nur im Online-Shop verfolgt (`EXTRA` in `scrape.py`), nicht in den dm-Filialen.
+Im Shop gilt eine Sorte als verfuegbar, sobald Einzelstueck oder 12er-Box lieferbar ist.
 
 ## Nachtruhe
 Von 22:00 bis 6:59 Uhr (deutsche Zeit, Sommer- und Winterzeit) fragt der Zeitplan nicht ab. GitHub startet den Lauf

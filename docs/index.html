@@ -2,8 +2,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Lini's Bites Tracker</title>
 <style>
-:root{--bg:#faf6f4;--fg:#2a2326;--card:#fff;--mut:#857b80;--ok:#2e9e5b;--okbg:#e4f4ea;--no:#c4bbbf;--line:#efe7e9;--pink:#e0457b;--warn:#fff3cd;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root{--bg:#161214;--fg:#f3ecee;--card:#221c1f;--mut:#a79ea2;--ok:#4cc27d;--okbg:#17301f;--no:#675e62;--line:#332b2f;--warn:#4a3d12}}
+:root{--bg:#faf6f4;--fg:#2a2326;--card:#fff;--mut:#857b80;--ok:#2e9e5b;--okbg:#e4f4ea;--no:#c4bbbf;--line:#efe7e9;--pink:#e0457b;--star:#b87400;--warn:#fff3cd;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{--bg:#161214;--fg:#f3ecee;--card:#221c1f;--mut:#a79ea2;--ok:#4cc27d;--okbg:#17301f;--no:#675e62;--line:#332b2f;--star:#f2b544;--warn:#4a3d12}}
 *{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;font:16px/1.4 system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--fg)}
 main{max-width:640px;margin:auto;padding:16px}
@@ -35,28 +35,43 @@ li .n{flex:1}li.no{color:var(--mut)}li em{font-style:normal;font-weight:600;colo
 svg.tl,svg.hm{width:100%;height:auto;display:block}svg text{font:10px system-ui,sans-serif;fill:var(--mut)}
 .tl .bg{fill:var(--line)}.tl .nodata{fill:var(--no);opacity:.3}.tl .gl{stroke:var(--card);stroke-width:1}.tl .mon{stroke:var(--no);stroke-width:1}
 .tl .ok{fill:var(--ok)}.hm .cell{fill:var(--line)}.hm .hot{fill:var(--ok)}
+.fav{border:2px solid var(--pink)}
+.stars{color:var(--star);letter-spacing:.08em;font-size:.95rem;line-height:1.3;display:block}.stars i{font-style:normal;color:var(--no)}
 .plain{cursor:default}.plain .dot{display:none}
 </style></head><body><main>
 <h1>🍫 Lini's Bites München</h1><div class="mut" id="u"></div>
-<div id="top"></div><label class="f"><input type="checkbox" id="only"> Nur verfügbare Sorten zeigen</label>
+<div id="top"></div><div id="favs"></div><label class="f"><input type="checkbox" id="only"> Nur verfügbare Sorten zeigen</label>
 <div id="list">lädt…</div><div id="more"></div>
 <p class="mut" style="margin-top:28px">Quelle: dm-Filialabfrage und linisbites.com. Grau heißt: dort aktuell keine Information oder nicht da. Rossmann ist pausiert. Nachts von 22 bis 7 Uhr wird nicht abgefragt.</p>
 </main><script>
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let D=null;
+let D=null,R={favorites:[],stars:{}};
+const key=s=>String(s).toLowerCase().replace(/[^a-z]/g,'');
+function stars(c){const n=R.stars[key(c.name)];return n?'<span class="stars" role="img" aria-label="'+n+' von 5 Sternen">'+'★'.repeat(n)+'<i>'+'★'.repeat(5-n)+'</i></span>':''}
 function chips(c){let h='';if(c.new)h+='<span class="chip new">NEU verfügbar</span>';
  if(c.online===true)h+='<span class="chip on">Online im Shop</span>';else if(c.online===false)h+='<span class="chip">Shop: nicht verfügbar</span>';return h}
 function thumb(c){return '<div class="thumb">'+(c.image?'<img loading="lazy" alt="" src="'+esc(c.image)+'" onerror="this.remove()">':esc(c.name.charAt(0)))+'</div>'}
+function card(c,fav){
+ const cls=fav?' fav':'',name='<b>'+(fav?'<span aria-hidden="true">❤️ </span>':'')+esc(c.name)+'</b>'+stars(c);
+ if(!c.tracked){
+  const tag=c.url?'a':'div',note=fav?'<span class="mut">'+(c.missing?'derzeit keine Daten':'nur im Online-Shop verfolgt')+'</span>':'';
+  return '<'+tag+' class="plain'+cls+'" style="text-decoration:none;color:inherit"'+(c.url?' href="'+esc(c.url)+'"':'')+'>'+thumb(c)+'<div class="info">'+name+note+'<div class="chips">'+chips(c)+'</div></div></'+tag+'>'}
+ const ok=c.count>0;
+ const st=c.stores.map(s=>'<li class="'+(s.inStock?'ok':'no')+'"><span class="d"></span><span class="n">'+esc(s.name)+'</span><small class="mut">'+(s.dist==null?'':esc(s.dist)+' km')+'</small>'+(s.inStock&&s.text?'<em>'+esc(s.text)+'</em>':'')+'</li>').join('');
+ return '<details class="'+cls.trim()+'" data-name="'+esc(c.name)+'"><summary>'+thumb(c)+'<div class="info">'+name+'<span class="mut">'+(ok?'in '+c.count+' von '+c.total+' Filialen':'aktuell in keiner Filiale')+'</span><div class="chips">'+chips(c)+'</div></div><div class="dot'+(ok?' ok':'')+'">'+c.count+'</div></summary><ul>'+st+'</ul><div class="hist"></div>'+(c.url?'<a class="link" href="'+esc(c.url)+'">Im Lini\'s Shop ansehen →</a>':'')+'</details>'}
 function render(){
- const only=document.getElementById('only').checked;
- const tr=D.cards.filter(c=>c.tracked&&(!only||c.count>0)),oth=D.cards.filter(c=>!c.tracked);
- document.getElementById('list').innerHTML=tr.map(c=>{
-  const ok=c.count>0;
-  const st=c.stores.map(s=>'<li class="'+(s.inStock?'ok':'no')+'"><span class="d"></span><span class="n">'+esc(s.name)+'</span><small class="mut">'+(s.dist==null?'':esc(s.dist)+' km')+'</small>'+(s.inStock&&s.text?'<em>'+esc(s.text)+'</em>':'')+'</li>').join('');
-  return '<details data-name="'+esc(c.name)+'"><summary>'+thumb(c)+'<div class="info"><b>'+esc(c.name)+'</b><span class="mut">'+(ok?'in '+c.count+' von '+c.total+' Filialen':'aktuell in keiner Filiale')+'</span><div class="chips">'+chips(c)+'</div></div><div class="dot'+(ok?' ok':'')+'">'+c.count+'</div></summary><ul>'+st+'</ul><div class="hist"></div>'+(c.url?'<a class="link" href="'+esc(c.url)+'">Im Lini\'s Shop ansehen →</a>':'')+'</details>'}).join('')||'<p class="mut">Keine Sorten verfügbar.</p>';
- document.getElementById('more').innerHTML=oth.length&&!only?'<h2>Weitere Sorten (nur online)</h2>'+oth.map(c=>'<a class="plain" style="text-decoration:none;color:inherit" href="'+esc(c.url)+'">'+thumb(c)+'<div class="info"><b>'+esc(c.name)+'</b><div class="chips">'+chips(c)+'</div></div></a>').join(''):'';
+ const only=document.getElementById('only').checked,favs=R.favorites.map(key),rest=D.cards.filter(c=>!favs.includes(key(c.name)));
+ const tr=rest.filter(c=>c.tracked&&(!only||c.count>0)),oth=rest.filter(c=>!c.tracked);
+ document.getElementById('list').innerHTML=(favs.length?'<h2>Weitere Sorten bei dm</h2>':'')+(tr.map(c=>card(c)).join('')||'<p class="mut">Keine Sorten verfügbar.</p>');
+ document.getElementById('more').innerHTML=oth.length&&!only?'<h2>Weitere Sorten (nur online)</h2>'+oth.map(c=>card(c)).join(''):'';
 }
-fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
+// Favoriten stehen immer da, auch wenn sie gerade nirgends verfuegbar sind; der Haken filtert nur die Listen darunter
+function renderFavs(){
+ document.getElementById('favs').innerHTML=R.favorites.length?'<h2>Favoriten</h2>'+R.favorites.map(n=>card(D.cards.find(c=>key(c.name)==key(n))||{name:n,missing:true},true)).join(''):'';
+}
+const ratings=fetch('ratings.json?'+Date.now()).then(r=>r.json()).then(j=>{
+ R.favorites=j.favorites||[];Object.entries(j.stars||{}).forEach(([n,v])=>{R.stars[key(n)]=Math.max(0,Math.min(5,Math.round(v)||0))})}).catch(()=>{});
+Promise.all([fetch('data.json?'+Date.now()).then(r=>r.json()),ratings]).then(([d])=>{
  D=d;D.cards=d.cards||[];
  // Nachtruhe: Stunden in der Ruhezeit zaehlen beim Alter nicht mit, sonst gaebe es jeden Morgen eine falsche Warnung
  const q=d.quiet,BF=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Berlin',hour:'2-digit',hourCycle:'h23'}),bh=t=>+BF.formatToParts(t).find(p=>p.type=='hour').value%24;
@@ -70,7 +85,7 @@ fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
  if(d.dm_unmatched&&d.dm_unmatched.length)t+='<div class="banner">Nicht gefunden: '+esc(d.dm_unmatched.join(', '))+'</div>';
  if(age>7)t+='<div class="banner">Die Daten sind '+Math.round(age)+' Std. alt.</div>';
  document.getElementById('top').innerHTML=t;
- document.getElementById('only').onchange=render;render();
+ document.getElementById('only').onchange=render;renderFavs();render();
 }).catch(e=>{document.getElementById('list').innerHTML='<div class="banner">Daten konnten nicht geladen werden.</div>'});
 
 let H=null,RANGE=30;const WD=['Mo','Di','Mi','Do','Fr','Sa','So'];
@@ -112,8 +127,8 @@ function drawHist(det){
  box.innerHTML='<h3>Verlauf</h3><div class="seg">'+[7,14,30].map(r=>'<button data-r="'+r+'"'+(r==RANGE?' class="on"':'')+'>'+r+' Tage</button>').join('')+'</div>'+tl+
   '<p class="mut" style="margin:4px 0 0">Grün = in der Filiale verfügbar. Zeitpunkt auf ca. 1 Std. genau, nachts erst ab 7 Uhr erkannt.</p>'+
   '<h3>Wann kommt Nachschub?</h3><svg class="hm" viewBox="0 0 '+(L+W+8)+' '+(14+7*15+2)+'" role="img" aria-label="Heatmap Wochentag und Uhrzeit">'+hm+'</svg><p class="mut" style="margin:4px 0 0">'+txt+'</p>'}
-document.getElementById('list').addEventListener('toggle',ev=>{if(ev.target.open)drawHist(ev.target)},true);
-document.getElementById('list').addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('button[data-r]');if(!b)return;
- RANGE=+b.dataset.r;document.querySelectorAll('#list details[open]').forEach(drawHist)});
-fetch('history.json?'+Date.now()).then(r=>r.json()).then(j=>{H=j;document.querySelectorAll('#list details[open]').forEach(drawHist)}).catch(()=>{});
+document.querySelector('main').addEventListener('toggle',ev=>{if(ev.target.open)drawHist(ev.target)},true);
+document.querySelector('main').addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('button[data-r]');if(!b)return;
+ RANGE=+b.dataset.r;document.querySelectorAll('main details[open]').forEach(drawHist)});
+fetch('history.json?'+Date.now()).then(r=>r.json()).then(j=>{H=j;document.querySelectorAll('main details[open]').forEach(drawHist)}).catch(()=>{});
 </script></body></html>
