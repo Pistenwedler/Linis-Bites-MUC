@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T12:52:30.555894Z",
+ "updated": "2026-12-26T18:00:53.545582Z",
  "quiet": {
   "from": 22,
   "to": 7
  },
  "dm": [],
- "dm_error": "RuntimeError('keine dm-Filialliste abrufbar (siehe dm_debug)') - zeige Stand von 2026-12-25 19:45 UTC",
+ "dm_error": "RuntimeError('keine dm-Filialliste abrufbar (siehe dm_debug)') - zeige Stand von 2026-12-26 12:52 UTC",
  "dm_unmatched": [],
  "links": {
   "lini": "https://linisbites.com/collections/pralinis"
