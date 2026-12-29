@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:55:38.910215Z",
+ "updated": "2026-12-29T10:47:42.440232Z",
  "quiet": {
   "from": 22,
   "to": 7
@@ -29,12 +29,12 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "35 Stück"
+     "text": "34 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "17 Stück"
+     "text": "28 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": false,
@@ -87,7 +87,7 @@
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "18 Stück"
+     "text": "30 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
@@ -135,12 +135,12 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "41 Stück"
+     "text": "40 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "32 Stück"
+     "text": "31 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
@@ -188,12 +188,12 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "24 Stück"
+     "text": "35 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "37 Stück"
+     "text": "36 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
@@ -241,12 +241,12 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "74 Stück"
+     "text": "121 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "55 Stück"
+     "text": "53 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
@@ -347,12 +347,12 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "17 Stück"
+     "text": "16 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "20 Stück"
+     "text": "19 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": false,
@@ -576,7 +576,7 @@
      "name": "dm Theresienhöhe 5",
      "dist": 1.13,
      "inStock": true,
-     "text": "17 Stück"
+     "text": "16 Stück"
     },
     {
      "name": "dm Plinganserstraße 33",
@@ -588,7 +588,7 @@
      "name": "dm Lindwurmstraße 95",
      "dist": 1.83,
      "inStock": true,
-     "text": "24 Stück"
+     "text": "35 Stück"
     },
     {
      "name": "dm Goethestraße 30",
@@ -600,13 +600,13 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "74 Stück"
+     "text": "121 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "41 Stück"
+     "text": "40 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
@@ -618,7 +618,7 @@
      "name": "dm Tegernseer Landstr. 64",
      "dist": 3.96,
      "inStock": true,
-     "text": "35 Stück"
+     "text": "34 Stück"
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-raspberry-almond-pralinis-packshot-box.jpg?v=1792477497&width=400",
@@ -647,7 +647,7 @@
      "name": "dm Theresienhöhe 5",
      "dist": 1.13,
      "inStock": true,
-     "text": "20 Stück"
+     "text": "19 Stück"
     },
     {
      "name": "dm Plinganserstraße 33",
@@ -659,7 +659,7 @@
      "name": "dm Lindwurmstraße 95",
      "dist": 1.83,
      "inStock": true,
-     "text": "37 Stück"
+     "text": "36 Stück"
     },
     {
      "name": "dm Goethestraße 30",
@@ -671,25 +671,25 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "55 Stück"
+     "text": "53 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "32 Stück"
+     "text": "31 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
      "dist": 3.43,
      "inStock": true,
-     "text": "18 Stück"
+     "text": "30 Stück"
     },
     {
      "name": "dm Tegernseer Landstr. 64",
      "dist": 3.96,
      "inStock": true,
-     "text": "17 Stück"
+     "text": "28 Stück"
     }
    ],
    "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-salted-pistachio-pralinis-packshot-box.jpg?v=1792477474&width=400",
