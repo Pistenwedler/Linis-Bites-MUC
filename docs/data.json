@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:39:33.298723Z",
+ "updated": "2026-12-31T18:39:08.993213Z",
  "quiet": {
   "from": 22,
   "to": 7
@@ -135,12 +135,12 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "34 Stück"
+     "text": "33 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "27 Stück"
+     "text": "26 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
@@ -188,7 +188,7 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "44 Stück"
+     "text": "41 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
@@ -241,17 +241,17 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "120 Stück"
+     "text": "118 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "58 Stück"
+     "text": "56 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "42 Stück"
+     "text": "39 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -299,7 +299,7 @@
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "19 Stück"
+     "text": "18 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
@@ -352,7 +352,7 @@
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "30 Stück"
+     "text": "29 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": false,
@@ -405,7 +405,7 @@
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "37 Stück"
+     "text": "35 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": false,
@@ -463,7 +463,7 @@
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "15 Stück"
+     "text": "14 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -511,7 +511,7 @@
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "42 Stück"
+     "text": "41 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
@@ -588,7 +588,7 @@
      "name": "dm Lindwurmstraße 95",
      "dist": 1.83,
      "inStock": true,
-     "text": "44 Stück"
+     "text": "41 Stück"
     },
     {
      "name": "dm Goethestraße 30",
@@ -600,13 +600,13 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "120 Stück"
+     "text": "118 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "34 Stück"
+     "text": "33 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
@@ -635,7 +635,7 @@
      "name": "dm Westendstraße 98",
      "dist": 0.6,
      "inStock": true,
-     "text": "37 Stück"
+     "text": "35 Stück"
     },
     {
      "name": "dm Tübinger Straße 3e",
@@ -647,13 +647,13 @@
      "name": "dm Theresienhöhe 5",
      "dist": 1.13,
      "inStock": true,
-     "text": "30 Stück"
+     "text": "29 Stück"
     },
     {
      "name": "dm Plinganserstraße 33",
      "dist": 1.73,
      "inStock": true,
-     "text": "42 Stück"
+     "text": "41 Stück"
     },
     {
      "name": "dm Lindwurmstraße 95",
@@ -665,19 +665,19 @@
      "name": "dm Goethestraße 30",
      "dist": 1.86,
      "inStock": true,
-     "text": "19 Stück"
+     "text": "18 Stück"
     },
     {
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "58 Stück"
+     "text": "56 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
      "dist": 2.82,
      "inStock": true,
-     "text": "27 Stück"
+     "text": "26 Stück"
     },
     {
      "name": "dm Kühbachstraße 3-9",
@@ -706,7 +706,7 @@
      "name": "dm Tübinger Straße 3e",
      "dist": 0.75,
      "inStock": true,
-     "text": "15 Stück"
+     "text": "14 Stück"
     },
     {
      "name": "dm Plinganserstraße 33",
@@ -730,7 +730,7 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "42 Stück"
+     "text": "39 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
