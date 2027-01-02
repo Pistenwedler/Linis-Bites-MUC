@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:17:55.663533Z",
+ "updated": "2027-01-02T13:31:05.479405Z",
  "quiet": {
   "from": 22,
   "to": 7
@@ -29,12 +29,12 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "28 Stück"
+     "text": "18 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "21 Stück"
+     "text": "17 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": false,
@@ -193,12 +193,12 @@
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "45 Stück"
+     "text": "42 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "28 Stück"
+     "text": "26 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -241,17 +241,17 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "118 Stück"
+     "text": "110 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
      "level": null,
-     "text": "56 Stück"
+     "text": "51 Stück"
     },
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "39 Stück"
+     "text": "37 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -400,7 +400,7 @@
     "Raspberry Almond": {
      "inStock": true,
      "level": null,
-     "text": "32 Stück"
+     "text": "31 Stück"
     },
     "Salted Pistachio": {
      "inStock": true,
@@ -516,7 +516,7 @@
     "Salted Peanut Butter": {
      "inStock": true,
      "level": null,
-     "text": "19 Stück"
+     "text": "18 Stück"
     },
     "Creamy Coconut": {
      "inStock": false,
@@ -564,7 +564,7 @@
      "name": "dm Westendstraße 98",
      "dist": 0.6,
      "inStock": true,
-     "text": "32 Stück"
+     "text": "31 Stück"
     },
     {
      "name": "dm Tübinger Straße 3e",
@@ -600,7 +600,7 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "118 Stück"
+     "text": "110 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
@@ -618,12 +618,12 @@
      "name": "dm Tegernseer Landstr. 64",
      "dist": 3.96,
      "inStock": true,
-     "text": "28 Stück"
+     "text": "18 Stück"
     }
    ],
-   "image": "",
-   "url": "",
-   "online": null
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-raspberry-almond-pralinis-packshot-box.jpg?v=1792477497&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-raspberry-almond-12er-box",
+   "online": true
   },
   {
    "name": "Salted Pistachio",
@@ -659,7 +659,7 @@
      "name": "dm Lindwurmstraße 95",
      "dist": 1.83,
      "inStock": true,
-     "text": "45 Stück"
+     "text": "42 Stück"
     },
     {
      "name": "dm Goethestraße 30",
@@ -671,7 +671,7 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "56 Stück"
+     "text": "51 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
@@ -689,12 +689,12 @@
      "name": "dm Tegernseer Landstr. 64",
      "dist": 3.96,
      "inStock": true,
-     "text": "21 Stück"
+     "text": "17 Stück"
     }
    ],
-   "image": "",
-   "url": "",
-   "online": null
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-salted-pistachio-pralinis-packshot-box.jpg?v=1792477474&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-salted-pistachio-12er-box",
+   "online": true
   },
   {
    "name": "Salted Peanut Butter",
@@ -712,13 +712,13 @@
      "name": "dm Plinganserstraße 33",
      "dist": 1.73,
      "inStock": true,
-     "text": "19 Stück"
+     "text": "18 Stück"
     },
     {
      "name": "dm Lindwurmstraße 95",
      "dist": 1.83,
      "inStock": true,
-     "text": "28 Stück"
+     "text": "26 Stück"
     },
     {
      "name": "dm Goethestraße 30",
@@ -730,7 +730,7 @@
      "name": "dm Sendlinger-Tor-Platz 11",
      "dist": 2.47,
      "inStock": true,
-     "text": "39 Stück"
+     "text": "37 Stück"
     },
     {
      "name": "dm Klenzestraße 52a",
@@ -763,9 +763,9 @@
      "text": ""
     }
    ],
-   "image": "",
-   "url": "",
-   "online": null
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-salted-peanut-pralinis-packshot-box.jpg?v=1792477510&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-salted-peanut-butter-12er-box",
+   "online": true
   },
   {
    "name": "Carrot Cake",
@@ -905,9 +905,9 @@
      "text": ""
     }
    ],
-   "image": "",
-   "url": "",
-   "online": null
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-creamy-coconut-pralinis-packshot-box.jpg?v=1792477447&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-creamy-coconut",
+   "online": true
   },
   {
    "name": "Matcha Raspberry",
@@ -976,9 +976,9 @@
      "text": ""
     }
    ],
-   "image": "",
-   "url": "",
-   "online": null
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-matcha-raspberry-pralinis-packshot-box.jpg?v=1792477504&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-matcha-raspberry",
+   "online": true
   },
   {
    "name": "Tiramisu",
@@ -1047,9 +1047,9 @@
      "text": ""
     }
    ],
-   "image": "",
-   "url": "",
-   "online": null
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-tiramisu-pralinis-packshot-box.jpg?v=1792477489&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-tiramisu-12er-box",
+   "online": true
   },
   {
    "name": "Vanilla Cookie",
@@ -1118,9 +1118,9 @@
      "text": ""
     }
    ],
-   "image": "",
-   "url": "",
-   "online": null
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-vanilla-cookie-pralinis-packshot-box.jpg?v=1792477481&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-vanilla-cookie",
+   "online": true
   },
   {
    "name": "White Hazelnut",
@@ -1189,9 +1189,109 @@
      "text": ""
     }
    ],
-   "image": "",
-   "url": "",
-   "online": null
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-white-hazelnut-pralinis-packshot-box.jpg?v=1792477530&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-white-hazelnut-community-edition",
+   "online": true
+  },
+  {
+   "name": "White Spekulatius",
+   "tracked": false,
+   "count": 0,
+   "total": 0,
+   "stores": [],
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-white-spekulatius-pralinis-boxshot.jpg?v=1796291399&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-white-spekulatius-lini-s-bites-x-adorable-caro-edition-12er-box-kopie",
+   "online": true
+  },
+  {
+   "name": "Spekulatius",
+   "tracked": false,
+   "count": 0,
+   "total": 0,
+   "stores": [],
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-spekulatius-pralinis-boxshot.jpg?v=1791535601&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-spekulatius",
+   "online": true
+  },
+  {
+   "name": "Salted Pretzel",
+   "tracked": false,
+   "count": 0,
+   "total": 0,
+   "stores": [],
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-pralinis-salted-pretzel-packshot-box.jpg?v=1792506989&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-salted-pretzel-12er-box",
+   "online": true
+  },
+  {
+   "name": "Al Limone",
+   "tracked": false,
+   "count": 0,
+   "total": 0,
+   "stores": [],
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-al-limone-pralinis-packshot-box.jpg?v=1792506963&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-al-limone-limited-wedding-edition",
+   "online": true
+  },
+  {
+   "name": "Brownie Caramel",
+   "tracked": false,
+   "count": 0,
+   "total": 0,
+   "stores": [],
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/inis-bites-energy-balls-brownie-caramel-pralinis-packshot-box.jpg?v=1792477456&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-brownie-caramel-12er-box",
+   "online": true
+  },
+  {
+   "name": "Hazelnut Choco",
+   "tracked": false,
+   "count": 0,
+   "total": 0,
+   "stores": [],
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-hazelnut-choco-pralinis-packshot-box.jpg?v=1792477465&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-hazelnut-choco",
+   "online": false
+  },
+  {
+   "name": "White Coconut",
+   "tracked": false,
+   "count": 0,
+   "total": 0,
+   "stores": [],
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-energy-balls-white-coconut-pralinis-packshot-box.jpg?v=1792477439&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-white-coconut-12er-box",
+   "online": true
+  },
+  {
+   "name": "Sweet Summer Bundle",
+   "tracked": false,
+   "count": 0,
+   "total": 0,
+   "stores": [],
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-bio-pralinis-sweet-summer-bundle-main-shot-trays.jpg?v=1793874399&width=400",
+   "url": "https://linisbites.com/products/bio-pralinis-sweet-summer-bundle",
+   "online": true
+  },
+  {
+   "name": "Cosy Moments Box",
+   "tracked": false,
+   "count": 0,
+   "total": 0,
+   "stores": [],
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-cosy-moments-box-main-shot.jpg?v=1795591307&width=400",
+   "url": "https://linisbites.com/products/cosy-moments-box",
+   "online": true
+  },
+  {
+   "name": "Lebkuchen",
+   "tracked": false,
+   "count": 0,
+   "total": 0,
+   "stores": [],
+   "image": "https://cdn.shopify.com/s/files/1/0080/9726/7810/files/linis-bites-eileens-lebkuchen-bites-boxshot.jpg?v=1791535577&width=400",
+   "url": "https://linisbites.com/products/bio-lebkuchen-bites",
+   "online": true
   }
  ],
  "dm_debug": [
@@ -1300,22 +1400,16 @@
    "https://products.dm.de/availability/api/v2/map/basic/DE/3105015/D37L,D4EL,D498,D09L,D5A3,D4KB,D4G3,D3A5,D53A,D0D8"
   ],
   [
-   403,
-   "https://linisbites.com/collections/pralinis/products.json?limit=250",
-   "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Verifying your connection...</title>\n\n    <"
+   "ok",
+   "https://linisbites.com/collections/pralinis/products.json?limit=250"
   ],
   [
-   "lini",
-   "<HTTPError 403: 'Forbidden'>"
-  ],
-  [
-   403,
-   "https://linisbites.com/products.json?limit=250",
-   "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Verifying your connection...</title>\n\n    <"
+   "ok",
+   "https://linisbites.com/products.json?limit=250"
   ],
   [
    "lini_sorten",
-   0
+   18
   ]
  ]
 }
